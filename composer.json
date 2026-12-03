@@ -1,7 +1,7 @@
 {
     "name": "mugoweb/data_import",
     "description": "eZ Publish extension for managing view extras",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -10,5 +10,8 @@
     ],
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "approved" }
     }
 }

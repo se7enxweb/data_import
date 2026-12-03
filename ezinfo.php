@@ -5,6 +5,7 @@ class mugodataimportInfo
     {
         return array( 'Name' => "<a href='http://www.mugo.ca'>Mugo Data Import</a>",
                       'Version' => "2.1",
+                      'Official status' => "Approved",
                       'Copyright' => "Copyright (C) 2013 <a href='http://www.mugo.ca'>Mugo Web</a>",
                       'License' => "GNU General Public License v2.0"
                      );

@@ -96,3 +96,5 @@ is using the API method "fromString". That method is implemented for all
 standard eZ Publish datatypes. For custom datatype you need to check
 if it has an implementation for the "fromString" method before using the
 data import extension with the custom datatype.
+
+**Official status:** Officially Approved for Exponential 6.
