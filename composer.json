@@ -1,6 +1,6 @@
 {
-    "name": "mugoweb/data_import",
-    "description": "eZ Publish extension for managing view extras",
+    "name": "se7enxweb/data_import",
+    "description": "A flexible tool to import any type of content into Exponential.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
